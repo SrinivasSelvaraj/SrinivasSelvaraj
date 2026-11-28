@@ -16,9 +16,9 @@
   <!-- Current streak (centre, ringed) -->
   <circle cx="490.0" cy="82" r="42" fill="none" stroke="#F472B6" stroke-width="5"/>
   <path d="M 490.0 30 q -9 12 0 22 q 9 -4 0 -22 z" fill="#F472B6"/>
-  <text x="490.0" y="95" text-anchor="middle" class="num" fill="#FFFFFF">116</text>
+  <text x="490.0" y="95" text-anchor="middle" class="num" fill="#FFFFFF">0</text>
   <text x="490.0" y="152" text-anchor="middle" class="lbl" fill="#22D3EE">Current Streak</text>
-  <text x="490.0" y="178" text-anchor="middle" class="dt">Aug 3 - Nov 26</text>
+  <text x="490.0" y="178" text-anchor="middle" class="dt"></text>
 
   <!-- Longest streak -->
   <text x="816.6666666666667" y="80" text-anchor="middle" class="num" fill="#E8ECF4">116</text>
