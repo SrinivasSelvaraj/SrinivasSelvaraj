@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/streak.svg?v=1797606735" width="100%" alt="GitHub Streak Stats" />
+  <img src="assets/streak.svg?v=1797690457" width="100%" alt="GitHub Streak Stats" />
 </p>
 
 <p align="center">
